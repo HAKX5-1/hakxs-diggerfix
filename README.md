@@ -1,2 +1,2 @@
-# hakxs-diggerfix-toyota-lexus
-I want to fix diggercars issues and here is totoya lexus :)
+# hakxs-diggerfix
+I want to fix diggercars issues :)
